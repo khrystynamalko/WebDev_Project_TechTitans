@@ -377,3 +377,88 @@ footer {
         height: 300px;
     }
 }
+
+.contact-section {
+    max-width: 650px;
+    margin: 0 auto 3rem;
+}
+
+.contact-form {
+    background-color: #ffffff;
+    border: 1px solid #f0e4ec;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 1.4rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #2b2b36;
+    margin-bottom: 0.4rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.75rem;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #fdfbfb;
+    color: #222222;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #6a3285;
+    box-shadow: 0 0 0 3px rgba(106, 50, 133, 0.2);
+}
+
+.form-group .input-error {
+    border-color: #b81450;
+    background-color: #fff5f8;
+}
+
+.error-msg {
+    color: #b81450;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-top: 0.35rem;
+    min-height: 1.2rem;
+}
+
+.submit-btn {
+    background-color: #6a3285;
+    color: #ffffff;
+    font-family: inherit;
+    font-size: 1.05rem;
+    font-weight: bold;
+    padding: 0.85rem 1.8rem;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover,
+.submit-btn:focus-visible {
+    background-color: #b81450;
+}
+
+.success-msg {
+    color: #1b5e20;
+    font-weight: bold;
+    margin-top: 1rem;
+    text-align: center;
+}

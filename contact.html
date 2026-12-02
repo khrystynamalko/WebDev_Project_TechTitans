@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enchanted Locks - Contact &amp; Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <nav class="main-nav" aria-label="Main navigation">
+            <div class="logo">Enchanted Locks</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="page-header">
+            <h1>Contact Enchanted Locks</h1>
+            <p>Ready for a transformation? Get in touch with Nina to book or ask a question.</p>
+        </div>
+    </header>
+
+    <main id="main-content" class="container">
+        <section class="contact-section">
+            <h2 class="section-title">Send Us a Message</h2>
+
+            <form id="contactForm" class="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="clientName">Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="clientName" name="clientName" required minlength="2" placeholder="Enter your full name">
+                    <span class="error-msg" id="nameError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="clientEmail">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="clientEmail" name="clientEmail" required placeholder="you@example.com">
+                    <span class="error-msg" id="emailError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="serviceType">Service <span aria-hidden="true">*</span></label>
+                    <select id="serviceType" name="serviceType" required>
+                        <option value="">-- Please choose a service --</option>
+                        <option value="Hair">Hair</option>
+                        <option value="Nails">Nails</option>
+                        <option value="Makeup">Makeup</option>
+                        <option value="Other">Other</option>
+                    </select>
+                    <span class="error-msg" id="serviceError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="inquiryType">Inquiry Type <span aria-hidden="true">*</span></label>
+                    <select id="inquiryType" name="inquiryType" required>
+                        <option value="">-- Please select an inquiry type --</option>
+                        <option value="booking">Booking</option>
+                        <option value="product recommendations">Product Recommendations</option>
+                        <option value="general questions">General Questions</option>
+                    </select>
+                    <span class="error-msg" id="inquiryError" aria-live="polite"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalDetails">Additional Details <span aria-hidden="true">*</span></label>
+                    <textarea id="additionalDetails" name="additionalDetails" rows="5" required minlength="10" placeholder="Tell us about your hair goals, preferred dates, or questions..."></textarea>
+                    <span class="error-msg" id="detailsError" aria-live="polite"></span>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Inquiry</button>
+                <p id="formSuccess" class="success-msg" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Enchanted Locks Salon. All rights reserved.</p>
+    </footer>
+
+    <script src="validation.js"></script>
+</body>
+</html>
+
